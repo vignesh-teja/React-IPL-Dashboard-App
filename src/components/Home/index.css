@@ -1,0 +1,63 @@
+/* Write your CSS here */
+.main-bg-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  height: 100vh;
+  background-size: cover;
+  margin: auto;
+  overflow-y: auto;
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+
+.title-img-container {
+  display: flex;
+  align-items: center;
+  align-self: center;
+}
+.teams-container {
+  overflow-y: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.main-title {
+  font-family: Bree Serif;
+  color: #ffffff;
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0px;
+}
+
+.main-logo-img {
+  height: 25px;
+  width: 25px;
+}
+
+.ipl-ul {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 10px;
+  overflow-y: auto;
+  margin: 0px;
+  padding: 0px;
+}
+
+@media (min-width: 320px) and (max-width: 425px) {
+  .main-bg-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+  }
+  .main-logo-img {
+    height: 20px;
+    width: 20px;
+  }
+  .main-title {
+    font-size: 23px;
+  }
+}
+
+div {
+  text-align: center;
+}

@@ -1,0 +1,50 @@
+/* Write your CSS here */
+.individual-match-card {
+  width: 300px;
+  background-color: #1e293b;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 20px;
+}
+
+.match-card-img {
+  height: 150px;
+  width: 200px;
+  align-self: center;
+}
+
+.m-team {
+  font-family: Bree Serif;
+  font-size: 27px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.m-res {
+  font-family: Bree Serif;
+  font-size: 18px;
+  color: #ffffff;
+  text-align: center;
+  padding-left: 5px;
+  padding-right: 5px;
+  margin-bottom: 0px;
+}
+
+.normal {
+  font-family: Bree Serif;
+  font-size: 23px;
+  font-weight: bold;
+  color: #e31a1a;
+}
+
+.active-status {
+  font-family: Bree Serif;
+  font-size: 23px;
+  font-weight: bold;
+  color: #18ed66;
+}
+
+@media (min-width: 320px) and (max-width: 425px) {
+}

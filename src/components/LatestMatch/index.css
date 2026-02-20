@@ -1,0 +1,145 @@
+/* Write your CSS here */
+.latest-match-bg {
+  border-radius: 15px;
+  background-color: #1e293b;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  padding-top: 10px;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.latest-match-left-contents {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: start;
+  gap: 90px;
+}
+
+.cnts {
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  max-width: 300px;
+}
+
+.opp-team {
+  font-family: Bree Serif;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 0px;
+}
+
+.date {
+  font-family: Bree Serif;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 0px;
+}
+
+.venue {
+  font-family: Bree Serif;
+  color: #ffffff;
+  font-size: 17px;
+  margin-bottom: 0px;
+  max-width: 200px;
+}
+
+.result {
+  font-family: Bree Serif;
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 0px;
+}
+
+.opp-team-img {
+  height: 200px;
+  width: 200px;
+  align-self: center;
+}
+
+.latest-match-right-contents {
+  display: flex;
+  flex-direction: column;
+  text-align: end;
+}
+
+.head {
+  font-family: Bree Serif;
+  color: #ffffff;
+  font-size: 20px;
+  margin: 0px;
+}
+
+.value {
+  font-family: Bree Serif;
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0px;
+}
+
+.umpires {
+  font-family: Bree Serif;
+  color: #ffffff;
+  font-size: 15px;
+  margin-bottom: 0px;
+}
+.mobile-only-hr {
+  display: none;
+}
+@media (width: 768px) {
+  .latest-match-left-contents {
+    gap: 0px;
+  }
+  .opp-team {
+    font-size: 27px;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 425px) {
+  .latest-match-bg {
+    flex-direction: column;
+    margin: 0px;
+    gap: 10px;
+  }
+  .opp-team {
+    font-size: 23px;
+  }
+  .opp-team-img {
+    width: 100px;
+    height: 100px;
+  }
+  .cnts {
+    max-width: 170px;
+    margin: 0px;
+  }
+  .latest-match-left-contents {
+    gap: 0px;
+  }
+  .venue {
+    margin: 0px;
+  }
+  .date {
+    margin-bottom: 0px;
+    margin: 0px;
+  }
+  .latest-match-right-contents {
+    align-self: flex-start;
+    text-align: start;
+    padding: 20px;
+  }
+  .mobile-only-hr {
+  display: block;
+  color: #ffffff;
+  height: 3px;
+  width: 98%;
+}
+}
